@@ -18,4 +18,4 @@ jobs:
         python-version: '3.12'
 
    - name: Run automated tests
-     run: python -m unittest  discvover -v
+     run: python -m unittest  discvover -s . -p "test_*.py" -v
